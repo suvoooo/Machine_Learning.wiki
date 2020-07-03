@@ -24,4 +24,4 @@ Below is a brief description of the contents of the repository.
 
     * _Expectation Maximization Algorithm_ : Possibly one of the most important concepts of probabilistic ML. Discussed in detail with a reference to Gaussian Mixture Model. For detailed post check [TDS](https://towardsdatascience.com/latent-variables-expectation-maximization-algorithm-fb15c4e0f32c). The [Notebook](https://github.com/suvoooo/Machine_Learning/blob/master/ExMax_ALgo/LVM.ipynb) should self-explanatory too!   
 
-9. _Data Cleaning_ : 
+9. _Data Cleaning_ : This is a rather basic/intermediate intro to data cleaning using Pandas. IMDB Movie data-set was used to show various examples. 
