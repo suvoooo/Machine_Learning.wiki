@@ -22,6 +22,6 @@ Below is a brief description of the contents of the repository.
 
     * _Conjugate Priors_ : Concept of conjugate priors, why and when they are useful are discussed in detail in a [TDS post](https://towardsdatascience.com/understanding-conjugate-priors-21b2824cddae). The [notebook](https://github.com/suvoooo/Machine_Learning/blob/master/Conjugate_prior/Conjugate_Prior.ipynb) should be pretty self-explanatory. 
 
-    * _Expectation Maximization Algorithm_ : Possibly one of the most important concepts of probabilistic ML. Discussed in detail with a reference to Gaussian Mixture Model. For detailed post check [TDS](https://towardsdatascience.com/latent-variables-expectation-maximization-algorithm-fb15c4e0f32c). The [Notebook](https://github.com/suvoooo/Machine_Learning/blob/master/ExMax_ALgo/LVM.ipynb) should self-explanatory too!   
+    * _Expectation Maximization Algorithm_ : Possibly one of the most important concepts of probabilistic ML. Discussed in detail with a reference to Gaussian Mixture Model. For detailed post check [TDS](https://towardsdatascience.com/latent-variables-expectation-maximization-algorithm-fb15c4e0f32c). The [Notebook](https://github.com/suvoooo/Machine_Learning/blob/master/ExMax_ALgo/LVM.ipynb) should be self-explanatory too!   
 
 9. _Data Cleaning_ : This is a rather basic/intermediate intro to data cleaning using Pandas. IMDB Movie data-set was used to show various examples. 
